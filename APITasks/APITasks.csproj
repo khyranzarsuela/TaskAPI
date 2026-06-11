@@ -1,0 +1,26 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.Data.SqlClient" Version="7.0.1" />
+    <PackageReference Include="Swashbuckle.AspNetCore" Version="6.6.2" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Reference Include="taskManagementAppService">
+      <HintPath>..\..\taskSystem\taskManagementAppService\bin\Debug\net8.0\taskManagementAppService.dll</HintPath>
+    </Reference>
+    <Reference Include="taskManagementDataService">
+      <HintPath>..\..\taskSystem\taskManagementAppService\bin\Debug\net8.0\taskManagementDataService.dll</HintPath>
+    </Reference>
+    <Reference Include="taskManagementModels">
+      <HintPath>..\..\taskSystem\taskManagementAppService\bin\Debug\net8.0\taskManagementModels.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+
+</Project>
